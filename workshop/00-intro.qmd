@@ -1,0 +1,199 @@
+---
+title: "Quantitative and Reproducible Research with R in the Humanities"
+subtitle: "LMU Blockseminar · WiSe 2026/27 · Course 14186"
+author: "Martin Schweinberger (University of Queensland)"
+date: "2026-12-18"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    chalkboard: false
+    incremental: false
+    code-line-numbers: true
+---
+
+## Welcome
+
+Four days together. Hands-on R for linguistics and the humanities.
+
+**Dates:** 18–19 December 2026 · 8–9 January 2027
+**Room:** Geschwister-Scholl-Platz 1 (C) / C 022
+**Time:** 10:00–16:00 daily
+**Repo:** [martinschweinberger.github.io/R-4-HASS](https://martinschweinberger.github.io/R-4-HASS/)
+
+---
+
+## Who I am
+
+- **Senior Lecturer in Applied Linguistics**, University of Queensland
+- **Director of Research**, UQ School of Languages and Cultures
+- **Director**, Language Technology and Data Analysis Laboratory
+  ([LADAL](https://ladal.edu.au/))
+- Chief Investigator & Steering Committee, Language Data Commons of
+  Australia (LDaCA)
+- Vice-President Profession, ISLE · Board member, ICAME
+- Associate Editor, *Australian Review of Applied Linguistics*
+
+---
+
+## What I work on
+
+- **Language variation and change** — English amplifiers, discourse
+  markers, particles; Irish, Australian, and NZ Englishes
+- **Digital discourse and vulgarity** — corpus-based, online and
+  social media
+- **Language data science** — computational humanities, NLP,
+  reproducibility, open science
+- **Research infrastructure** for the humanities
+- **Learner language** and applied linguistics
+- **Computational acoustic phonetics**
+
+---
+
+## A short bridge
+
+- Native German speaker
+- Magister and PhD (summa cum laude) from Universität Hamburg
+- Habilitationsäquivalent from UiT (Tromsø)
+- Since 2019 in Brisbane; back in Germany for Christmas
+
+So: we'll teach in English, but **ask questions in German** if that is
+faster — I will answer in whichever language serves you better.
+
+---
+
+## Why this course
+
+Humanities research is increasingly quantitative and computational.
+The tools exist; the training often does not.
+
+By the end of four days you will:
+
+- Have a reproducible R / Quarto / GitHub workflow set up on your laptop
+- Be able to load, clean, analyse, and visualise linguistic data
+- Know the core text analytics methods — concordancing, frequency,
+  collocation, POS tagging, network graphs
+- Have met mixed-effects models and conditional inference trees
+- Publish your own research website
+
+---
+
+## Four days {.smaller}
+
+| Day | Date       | Focus                       |
+|-----|------------|-----------------------------|
+| 1   | Fri 18 Dec | **Foundations** — RStudio, projects, Git/GitHub, data import, dplyr, ggplot2 |
+| 2   | Sat 19 Dec | **Text analytics** — strings, regex, quanteda, concordancing, frequency, collocation, POS tagging |
+| 3   | Fri 8 Jan  | **Statistics & modelling** — mixed-effects models, conditional inference trees |
+| 4   | Sat 9 Jan  | **Reproducible publishing** — Quarto, GitHub Pages, your own research website |
+
+---
+
+## Daily structure
+
+- **10:00–11:30** — Session 1
+- **11:30–11:45** — Short break
+- **11:45–13:00** — Session 2
+- **13:00–14:00** — Lunch
+- **14:00–15:15** — Session 3
+- **15:15–15:30** — Short break
+- **15:30–16:00** — Session 4 + wrap
+
+Roughly. The schedule flexes with how the room is doing.
+
+---
+
+## How I teach
+
+- Short intros, then hands-on
+- I demonstrate, you apply
+- Three-beat rhythm: concept → walkthrough → exercise
+- **Raise your hand when you're stuck** — if you are, at least two
+  others are too
+
+The workshop is practice-oriented. Expect to spend most of each day
+with your hands on the keyboard.
+
+---
+
+## Materials
+
+Everything lives in one GitHub repository:
+
+**[martinschweinberger.github.io/R-4-HASS](https://martinschweinberger.github.io/R-4-HASS/)**
+
+- `workshop/day1.qmd`–`day4.qmd` — your workbooks for each day
+- `chapters/` — the full course book (reference, not reading)
+- `data/` — course datasets
+- `README.md` — course overview, software, assessment summary
+- `TASK_DESCRIPTIONS.md` — full Prüfungsleistung specs and marking sheets
+
+Data arrives on a USB stick — pass it along when you're done.
+
+---
+
+## Assessment (Prüfungsleistung) {.smaller}
+
+Format is set by the **module you registered under in LSF**, not by
+choice.
+
+- **Hausarbeit** — P 12.2 (Lehramt Gymnasium)
+- **Dokumentation** — WP 7.1, 18.1, 24.1, 25.1, 27.1, 32.1, WP Ang
+  3.1/5.1/6.1/7.1/8.1
+- **Thesenpapier** — WP 33.1
+- **Essay** — WP 2.1, WP Ang 2.1
+
+**Deadline: 31 March 2027.**
+Submit by email from your `@campus.lmu.de` to `m.schweinberger@uq.edu.au`.
+Subject: `LMU final assessment FIRST NAME LAST NAME`.
+
+Full spec: see `TASK_DESCRIPTIONS.md` in the repo.
+
+---
+
+## Housekeeping
+
+- **Wifi** — eduroam with your LMU login
+- **Toilets** — down the corridor
+- **Food & coffee** — Mensa, cafés around Geschwister-Scholl-Platz
+- **Phones** — on silent, no laptops closed during walkthroughs
+- **Questions** — any time, in English or German
+- **Recording** — none; take your own notes in your `.qmd` files
+
+---
+
+## Today (Day 1)
+
+1. **§1 — RStudio, projects, packages** (60 min)
+2. **§2 — Git & GitHub** (the trickiest part)
+3. **§3 — Data in R: types and import**
+4. **§4 — Data manipulation with dplyr**
+5. **§5 — First ggplot2**
+
+By 16:00 today you will have a public GitHub repo, a historical
+linguistics dataset analysed, and a publication-ready figure pushed to
+GitHub.
+
+---
+
+## Before we start
+
+Three quick things:
+
+1. **Open RStudio** and check you can see the four panes
+2. **Open the repo page** in your browser:
+   `martinschweinberger.github.io/R-4-HASS`
+3. **Open `workshop/day1.qmd`** (or wait — I'll guide you through
+   cloning it in a moment)
+
+If anything is not installed: raise your hand **now**, not in 20
+minutes.
+
+---
+
+## Let's go
+
+Questions before we dive in?
+
+Otherwise — welcome to R.

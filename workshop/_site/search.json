@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "00-intro.html#welcome",
+    "href": "00-intro.html#welcome",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Welcome",
+    "text": "Welcome\nFour days together. Hands-on R for linguistics and the humanities.\nDates: 18–19 December 2026 · 8–9 January 2027 Room: Geschwister-Scholl-Platz 1 (C) / C 022 Time: 10:00–16:00 daily Repo: martinschweinberger.github.io/R-4-HASS"
+  },
+  {
+    "objectID": "00-intro.html#who-i-am",
+    "href": "00-intro.html#who-i-am",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Who I am",
+    "text": "Who I am\n\nSenior Lecturer in Applied Linguistics, University of Queensland\nDirector of Research, UQ School of Languages and Cultures\nDirector, Language Technology and Data Analysis Laboratory (LADAL)\nChief Investigator & Steering Committee, Language Data Commons of Australia (LDaCA)\nVice-President Profession, ISLE · Board member, ICAME\nAssociate Editor, Australian Review of Applied Linguistics"
+  },
+  {
+    "objectID": "00-intro.html#what-i-work-on",
+    "href": "00-intro.html#what-i-work-on",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "What I work on",
+    "text": "What I work on\n\nLanguage variation and change — English amplifiers, discourse markers, particles; Irish, Australian, and NZ Englishes\nDigital discourse and vulgarity — corpus-based, online and social media\nLanguage data science — computational humanities, NLP, reproducibility, open science\nResearch infrastructure for the humanities\nLearner language and applied linguistics\nComputational acoustic phonetics"
+  },
+  {
+    "objectID": "00-intro.html#a-short-bridge",
+    "href": "00-intro.html#a-short-bridge",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "A short bridge",
+    "text": "A short bridge\n\nNative German speaker\nMagister and PhD (summa cum laude) from Universität Hamburg\nHabilitationsäquivalent from UiT (Tromsø)\nSince 2019 in Brisbane; back in Germany for Christmas\n\nSo: we’ll teach in English, but ask questions in German if that is faster — I will answer in whichever language serves you better."
+  },
+  {
+    "objectID": "00-intro.html#why-this-course",
+    "href": "00-intro.html#why-this-course",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Why this course",
+    "text": "Why this course\nHumanities research is increasingly quantitative and computational. The tools exist; the training often does not.\nBy the end of four days you will:\n\nHave a reproducible R / Quarto / GitHub workflow set up on your laptop\nBe able to load, clean, analyse, and visualise linguistic data\nKnow the core text analytics methods — concordancing, frequency, collocation, POS tagging, network graphs\nHave met mixed-effects models and conditional inference trees\nPublish your own research website"
+  },
+  {
+    "objectID": "00-intro.html#four-days",
+    "href": "00-intro.html#four-days",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Four days",
+    "text": "Four days\n\n\n\n\n\n\n\n\nDay\nDate\nFocus\n\n\n\n\n1\nFri 18 Dec\nFoundations — RStudio, projects, Git/GitHub, data import, dplyr, ggplot2\n\n\n2\nSat 19 Dec\nText analytics — strings, regex, quanteda, concordancing, frequency, collocation, POS tagging\n\n\n3\nFri 8 Jan\nStatistics & modelling — mixed-effects models, conditional inference trees\n\n\n4\nSat 9 Jan\nReproducible publishing — Quarto, GitHub Pages, your own research website"
+  },
+  {
+    "objectID": "00-intro.html#daily-structure",
+    "href": "00-intro.html#daily-structure",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Daily structure",
+    "text": "Daily structure\n\n10:00–11:30 — Session 1\n11:30–11:45 — Short break\n11:45–13:00 — Session 2\n13:00–14:00 — Lunch\n14:00–15:15 — Session 3\n15:15–15:30 — Short break\n15:30–16:00 — Session 4 + wrap\n\nRoughly. The schedule flexes with how the room is doing."
+  },
+  {
+    "objectID": "00-intro.html#how-i-teach",
+    "href": "00-intro.html#how-i-teach",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "How I teach",
+    "text": "How I teach\n\nShort intros, then hands-on\nI demonstrate, you apply\nThree-beat rhythm: concept → walkthrough → exercise\nRaise your hand when you’re stuck — if you are, at least two others are too\n\nThe workshop is practice-oriented. Expect to spend most of each day with your hands on the keyboard."
+  },
+  {
+    "objectID": "00-intro.html#materials",
+    "href": "00-intro.html#materials",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Materials",
+    "text": "Materials\nEverything lives in one GitHub repository:\nmartinschweinberger.github.io/R-4-HASS\n\nworkshop/day1.qmd–day4.qmd — your workbooks for each day\nchapters/ — the full course book (reference, not reading)\ndata/ — course datasets\nREADME.md — course overview, software, assessment summary\nTASK_DESCRIPTIONS.md — full Prüfungsleistung specs and marking sheets\n\nData arrives on a USB stick — pass it along when you’re done."
+  },
+  {
+    "objectID": "00-intro.html#assessment-prüfungsleistung",
+    "href": "00-intro.html#assessment-prüfungsleistung",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Assessment (Prüfungsleistung)",
+    "text": "Assessment (Prüfungsleistung)\nFormat is set by the module you registered under in LSF, not by choice.\n\nHausarbeit — P 12.2 (Lehramt Gymnasium)\nDokumentation — WP 7.1, 18.1, 24.1, 25.1, 27.1, 32.1, WP Ang 3.1/5.1/6.1/7.1/8.1\nThesenpapier — WP 33.1\nEssay — WP 2.1, WP Ang 2.1\n\nDeadline: 31 March 2027. Submit by email from your @campus.lmu.de to m.schweinberger@uq.edu.au. Subject: LMU final assessment FIRST NAME LAST NAME.\nFull spec: see TASK_DESCRIPTIONS.md in the repo."
+  },
+  {
+    "objectID": "00-intro.html#housekeeping",
+    "href": "00-intro.html#housekeeping",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Housekeeping",
+    "text": "Housekeeping\n\nWifi — eduroam with your LMU login\nToilets — down the corridor\nFood & coffee — Mensa, cafés around Geschwister-Scholl-Platz\nPhones — on silent, no laptops closed during walkthroughs\nQuestions — any time, in English or German\nRecording — none; take your own notes in your .qmd files"
+  },
+  {
+    "objectID": "00-intro.html#today-day-1",
+    "href": "00-intro.html#today-day-1",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Today (Day 1)",
+    "text": "Today (Day 1)\n\n§1 — RStudio, projects, packages (60 min)\n§2 — Git & GitHub (the trickiest part)\n§3 — Data in R: types and import\n§4 — Data manipulation with dplyr\n§5 — First ggplot2\n\nBy 16:00 today you will have a public GitHub repo, a historical linguistics dataset analysed, and a publication-ready figure pushed to GitHub."
+  },
+  {
+    "objectID": "00-intro.html#before-we-start",
+    "href": "00-intro.html#before-we-start",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Before we start",
+    "text": "Before we start\nThree quick things:\n\nOpen RStudio and check you can see the four panes\nOpen the repo page in your browser: martinschweinberger.github.io/R-4-HASS\nOpen workshop/day1.qmd (or wait — I’ll guide you through cloning it in a moment)\n\nIf anything is not installed: raise your hand now, not in 20 minutes."
+  },
+  {
+    "objectID": "00-intro.html#lets-go",
+    "href": "00-intro.html#lets-go",
+    "title": "Quantitative and Reproducible Research with R in the Humanities",
+    "section": "Let’s go",
+    "text": "Let’s go\nQuestions before we dive in?\nOtherwise — welcome to R."
+  }
+]
