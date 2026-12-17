@@ -314,6 +314,91 @@ readr::read_delim(here::here("data", "some_file.txt"), delim = ";")
 
 Lesson: inspect first, trust later. File extensions are a convention, not a contract.
 
+---
+### Loading many files at once
+
+Corpus linguistics typically means a *folder of files* — one text per document, one transcript per interview, one chapter per book. You rarely want to type out 50 separate `read_csv()` calls. The pattern is: list the files, then read them all with one call.
+
+Let's build a tiny demo corpus programmatically, then load it:
+
+```{r make-samples}
+dir.create(here::here("data", "samples"), showWarnings = FALSE)
+
+writeLines("The cat sat on the mat.",
+           here::here("data", "samples", "doc1.txt"))
+writeLines("The dog chased the cat.",
+           here::here("data", "samples", "doc2.txt"))
+writeLines("A mouse ran across the floor.",
+           here::here("data", "samples", "doc3.txt"))
+```
+
+List the files:
+
+```{r list-samples}
+corpus_files <- list.files(
+  here::here("data", "samples"),
+  pattern    = "\\.txt$",
+  full.names = TRUE
+)
+
+corpus_files
+```
+
+`list.files()` returns a vector of file paths. `pattern = "\\.txt$"` filters to .txt files only — a small regex you'll meet properly tomorrow. `full.names = TRUE` returns full paths rather than bare filenames.
+
+Read all three in one call with `purrr::map()`:
+
+```{r read-many}
+corpus_texts <- corpus_files |>
+  purrr::map_chr(~ paste(readLines(.x), collapse = " "))
+
+names(corpus_texts) <- basename(corpus_files)
+corpus_texts
+```
+
+`purrr::map_chr()` applies a function to each element of `corpus_files` and returns a character vector. The `~ paste(readLines(.x), collapse = " ")` part is a one-line anonymous function — `.x` is each file path in turn. `basename()` strips the folder path and keeps only the filename for naming.
+
+A tidier result: one tibble with filename and text columns.
+
+```{r corpus-tibble}
+corpus_tbl <- tibble::tibble(
+  file = basename(corpus_files),
+  text = corpus_texts
+)
+
+corpus_tbl
+```
+
+This pattern — `list.files()` + `purrr::map()` + bind to a tibble — is the workhorse of any corpus-based project. Learn it once; reuse it whenever data arrives as a folder.
+
+### Exercise 3.2 — load all .rda files in data/
+
+Fill in the gaps to list and read every `.rda` file in your `data/` folder into a named list.
+
+```{r ex-3-2, eval=FALSE}
+# 1. List all .rda files in data/
+rda_files <- list.files(
+  here::here("___"),
+  pattern    = "\\.___$",
+  full.names = TRUE
+)
+
+rda_files
+
+# 2. Read each file with readRDS and store in a list
+rda_contents <- purrr::map(rda_files, ___)
+
+# 3. Name each element after its source file (without the .rda extension)
+names(rda_contents) <- tools::file_path_sans_ext(basename(___))
+
+# Preview: class of each loaded object
+purrr::map(rda_contents, class)
+```
+
+See **Solution 3.2** at the bottom.
+
+---
+
 ### Load the real data
 
 Now the main dataset for the rest of today — `pvd.rda`, the Penn Parsed Corpora of Historical English preposition data:
@@ -687,6 +772,27 @@ pdat |>
 ```
 
 **What to look for:** `dim()` gives rows × columns. `range()` of `Date` gives the earliest and latest years. The mean `Prepositions` value should be small (a relative frequency). The CSV file should now exist in your `output/` folder.
+
+## Solution 3.2 — load all .rda files
+
+```{r sol-3-2}
+rda_files <- list.files(
+  here::here("data"),
+  pattern    = "\\.rda$",
+  full.names = TRUE
+)
+
+rda_files
+
+rda_contents <- purrr::map(rda_files, readRDS)
+names(rda_contents) <- tools::file_path_sans_ext(basename(rda_files))
+
+purrr::map(rda_contents, class)
+```
+
+**What to look for:** `rda_files` should list every `.rda` file in your data folder — at minimum `testdat.rda` and `pvd.rda`, more if Day 2's author corpora are already on the USB. `rda_contents` is a named list; each element is whatever R object was saved into that file (usually a tibble or data frame). The `class()` map shows the type of each loaded object at a glance.
+
+---
 
 ## Solution 4.1 — three analytical questions
 
