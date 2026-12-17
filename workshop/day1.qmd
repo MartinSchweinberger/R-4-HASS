@@ -301,7 +301,7 @@ readLines(here::here("data", "testdat.txt"), n = 3)
 Based on what you see — tabs, commas, semicolons — pick the appropriate reader. For tab-separated:
 
 ```{r import-txt}
-testdat_txt <- readr::read_tsv(here::here("data", "testdat.txt"))
+testdat_txt <- read.delim(here::here("data", "testdat.txt"), sep = "\t")
 dplyr::glimpse(testdat_txt)
 ```
 
