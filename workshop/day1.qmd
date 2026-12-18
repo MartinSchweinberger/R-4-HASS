@@ -106,7 +106,7 @@ here::here("data")
 
 The `::` syntax means "this function from this package". It's explicit and useful when two packages have the same function name.
 
-### Exercise 1.1 — folder paths
+### Exercise 1.1 — folder paths 
 
 Confirm that your project has the three folders you just created, and that `here::here()` resolves to their full paths.
 

@@ -231,7 +231,7 @@ str_replace_all(text, "[a-z.]+@[a-z.]+\\.[a-z]+", "[EMAIL]")
 str_count(text, "\\d+")
 ```
 
-### A tip: use regex101.com
+### A tip: use regex101.com 
 
 Paste any text and any pattern at <https://regex101.com/> and watch it highlight matches in real time. Use the ECMAScript flavour — close enough to R's for teaching. This is faster than reading documentation.
 
