@@ -150,7 +150,7 @@ You should see something like `git version 2.43.0`. If you see `command not foun
 In the Terminal:
 
 ```bash
-git config --global user.name "Your Name"
+git config --global user.name "MartinSchweinberger"
 git config --global user.email "your-email@example.com"
 ```
 
@@ -183,7 +183,7 @@ Still in your browser:
 8. **Generate token**
 9. **Copy the token immediately — it's shown only once**. Paste it into a text file as a backup.
 
-### Push your project
+### Push your project 
 
 Back in RStudio's Terminal, inside your `R-4-HASS` project folder:
 
