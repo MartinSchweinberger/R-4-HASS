@@ -153,8 +153,7 @@ transcript <- c(
 # Trim whitespace and uppercase the speaker tag
 cleaned <- transcript |>
   str_trim() |>
-  str_to_upper() |>
-  ___
+  str_to_upper()
 
 # Split into speaker and utterance on the colon-space separator
 # Result: a tibble with columns `speaker` and `utterance`
